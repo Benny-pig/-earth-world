@@ -1,40 +1,29 @@
 {
- "built": "2026-11-16",
- "period": "8 October-14 October 2026",
+ "built": "2026-11-30",
+ "period": "12 November-18 November 2026",
  "note": "來源:Smithsonian Institution Global Volcanism Program / USGS Weekly Volcanic Activity Report(每週四更新,初步報告)。",
  "items": [
   {
-   "name": "Krakatau",
-   "zh": "喀拉喀托火山",
-   "country": "Indonesia",
-   "countryZh": "印尼",
-   "status": "new",
-   "statusZh": "新噴發",
-   "lat": -6.101,
-   "lon": 105.423,
-   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported an increase in low-level eruptive activity at Krakatau starting in early October. During 21 September-9 October seismicity indicating both shallow and deep magmatic processes did not significantly increase. Minor white-to-black ash plumes were occasionally visible in webcam images rising as high as 50 m above the crater, though weather conditions som…"
+   "name": "Bulusan",
+   "zh": "布盧桑火山",
+   "country": "Philippines",
+   "countryZh": "菲律賓",
+   "status": "unrest",
+   "statusZh": "新的異常",
+   "lat": 12.769,
+   "lon": 124.056,
+   "text": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported increased seismicity at Bulusan in a 14 November advisory, noting that a total of 205 volcanic earthquakes were recorded by the seismic network during 0000-1400. The seismicity mostly consisted of volcano-tectonic earthquakes associated with rock fracturing located at depths of less than 20 km beneath the edifice. Weak-to-moderate gas emission…"
   },
   {
-   "name": "Manam",
-   "zh": "馬南火山",
-   "country": "Papua New Guinea",
-   "countryZh": "巴布亞紐幾內亞",
+   "name": "Mayon",
+   "zh": "馬榮火山",
+   "country": "Philippines",
+   "countryZh": "菲律賓",
    "status": "new",
    "statusZh": "新噴發",
-   "lat": -4.08,
-   "lon": 145.037,
-   "text": "The Darwin Volcanic Ash Advisory Centre (VAAC) reported that ash plumes from Manam rose to 2.1 km (7,000 ft) a.s.l. and drifted E, NE, N, and NW during 8-9 and 11-13 October. Source: Darwin Volcanic Ash Advisory Centre (VAAC)"
-  },
-  {
-   "name": "Marapi",
-   "zh": "馬拉皮火山",
-   "country": "Indonesia",
-   "countryZh": "印尼",
-   "status": "new",
-   "statusZh": "新噴發",
-   "lat": -0.38,
-   "lon": 100.474,
-   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that activity at Marapi (on Sumatra) continued during 8-14 October. An eruptive event was recorded at 0002 on 13 October by the seismic network but not visually observed due to weather conditions. The Alert Level remained at 2 (on a scale of 1-4) and the public was warned to stay 3 km away from the active crater. Source: Pusat Vulkanologi dan Mitigas…"
+   "lat": 13.257,
+   "lon": 123.685,
+   "text": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported ongoing eruptive activity at Mayon during 11-18 November. The seismic network recorded 8-20 daily volcanic earthquakes, four rockfalls on 11 November, and one rockfall on 14 November. Sulfur dioxide emissions averaged 970-2,293 tonnes per day. Emissions rose as high as 200 m above the crater and mainly drifted NW, W, and SW. Minor Strombolian …"
   },
   {
    "name": "Nevados de Chillan",
@@ -45,7 +34,29 @@
    "statusZh": "新噴發",
    "lat": -36.868,
    "lon": -71.378,
-   "text": "The Servicio Nacional de Geología y Minería (SERNAGEOMIN) and the Servicio Geológico Minero Argentino (SEGEMAR) reported that eruptive activity at Nevados de Chillán was ongoing in mid-October. A new lava flow was first visible at the summit of Nuevo volcano on 29 September and traveled SW. During a field visit on 1 October scientists observed the ejection of meter-sized blocks as high as 500 m above the summit and o…"
+   "text": "The eruption at Nevados de Chillán was ongoing during 12-18 November based on reports from the Servicio Nacional de Geología y Minería (SERNAGEOMIN), the Servicio Geológico Minero Argentino (SEGEMAR), and the Buenos Aires Volcanic Ash Advisory Center (VAAC). Based on webcam images SERNAGEOMIN reported that an eruptive event at 1703 on 12 November was associated with a long-period earthquake and produced an ash-and-ga…"
+  },
+  {
+   "name": "Pelorus Reef",
+   "zh": "",
+   "country": "Tonga",
+   "countryZh": "東加",
+   "status": "new",
+   "statusZh": "新噴發",
+   "lat": -22.846,
+   "lon": -176.43,
+   "text": "The Tonga Geological Services (TGS) reported new eruptive activity at Pelorus Reef, previously referred to as Volcano 8 (cruise designation) or Tofua Arc at 22.8°S (arc location), during 13-16 November. Thermal anomalies were identified in satellite images on 13 and 15 November, rising steam plumes were visible in a 14 November image, and discolored water and floating pumice rafts were identified in images during 14-…"
+  },
+  {
+   "name": "Ahyi",
+   "zh": "",
+   "country": "United States",
+   "countryZh": "美國",
+   "status": "cont",
+   "statusZh": "持續噴發",
+   "lat": 20.437,
+   "lon": 145.03,
+   "text": "The US Geological Survey reported that a submarine plume of discolored greenish water was visible in a 10 November satellite image over Ahyi Seamount. No signals were detected in data from underwater pressure sensors near Wake Island (about 2,270 km E of Ahyi). The Aviation Color Code remained at Yellow (the second lowest level on a four-color scale) and the Volcano Alert Level remained at Advisory (the second lowest…"
   },
   {
    "name": "Aira",
@@ -56,18 +67,7 @@
    "statusZh": "持續噴發",
    "lat": 31.577,
    "lon": 130.659,
-   "text": "The Japan Meteorological Agency (JMA) reported ongoing eruptive activity at Minamidake Crater (Aira Caldera?s Sakurajima volcano) during 5-12 October. Crater incandescence was visible in nighttime webcam images during 5-9 October. A total of 15 eruptive events during 5-8 October produced ash plumes that rose 1-1.6 km above the crater and drifted in various directions. The Alert Level remained at 3 (on a 5-level scale…"
-  },
-  {
-   "name": "Bezymianny",
-   "zh": "別茲米安納火山",
-   "country": "Russia",
-   "countryZh": "俄羅斯",
-   "status": "cont",
-   "statusZh": "持續噴發",
-   "lat": 55.972,
-   "lon": 160.595,
-   "text": "The Kamchatkan Volcanic Eruption Response Team (KVERT) reported that effusive activity at Bezymianny continued during 8-14 October. A thermal anomaly was identified in satellite images on most days; the volcano was occasionally obscured by weather clouds. Dates and times are provided in Coordinated Universal Time (UTC); events are in local time only where specified. Source: Kamchatkan Volcanic Eruption Response Team …"
+   "text": "The Japan Meteorological Agency (JMA) reported ongoing eruptive activity at Minamidake Crater (Aira Caldera?s Sakurajima volcano) during 9-16 November. Volcanologists conducted a field survey on 10 November and measured extremely high sulfur dioxide emissions, averaging 3,600 tons per day. Eruptive events at 1038 and 1121 on 12 November generated ash plumes that rose 1.2 km above the crater rim and drifted NW. Very s…"
   },
   {
    "name": "Dukono",
@@ -78,18 +78,7 @@
    "statusZh": "持續噴發",
    "lat": 1.699,
    "lon": 127.878,
-   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that eruptive activity at Dukono continued during 8-14 October, though hazy conditions prevented visual observations. Eruptive events were recorded by the seismic network during 8 and 10-12 October. Faint rumbling was heard at the Dukono observation post (11 km N) on 10 October. The Alert Level remained at Level 2 (on a scale of 1-4) and the public w…"
-  },
-  {
-   "name": "Etna",
-   "zh": "埃特納火山",
-   "country": "Italy",
-   "countryZh": "義大利",
-   "status": "cont",
-   "statusZh": "持續噴發",
-   "lat": 37.748,
-   "lon": 14.999,
-   "text": "The Sezione di Catania - Osservatorio Etneo (INGV) reported that eruptive activity at Etna?s summit craters during 5-11 October was characterized by gas emissions at the summit craters and periodic minor ash emissions at Northeast Crater (NEC). Adverse weather conditions often prevented visual observations. The volcano Alert Level remained at Yellow (the second lowest level on a four-level scale) according to the Dip…"
+   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that eruptive activity at Dukono continued during 12-18 November. Daily gray or gray-and-white ash plumes rose as high as 1 km above the crater rim and drifted NW, W, and SW. The Alert Level remained at Level 2 (on a scale of 1-4) and the public was warned to stay 4 km away from the Malupang Warirang Crater. Source: Pusat Vulkanologi dan Mitigasi Ben…"
   },
   {
    "name": "Fuego",
@@ -100,7 +89,7 @@
    "statusZh": "持續噴發",
    "lat": 14.475,
    "lon": -90.881,
-   "text": "The Instituto Nacional de Sismología, Vulcanologia, Meteorologia e Hidrología (INSIVUMEH) reported that eruptive activity at Fuego continued during 6-14 October. Daily explosions recorded by the seismic network, at rates of 2-8 per hour, generated gas-and-ash plumes that rose as high as 1.1 km above the summit and mainly drifted as far as 40 km in various directions. Shock waves and rumbling sounds from explosions we…"
+   "text": "The Instituto Nacional de Sismología, Vulcanologia, Meteorologia e Hidrología (INSIVUMEH) reported that eruptive activity at Fuego continued during 11-18 November. Daily explosions recorded by the seismic network, at rates of 1-8 per hour, generated gas-and-ash plumes that rose as high as 1.2 km above the summit and mainly drifted as far as 40 km N, NE, and E; plumes drifted S and SW during 17-28 November. Weather cl…"
   },
   {
    "name": "Great Sitkin",
@@ -111,7 +100,7 @@
    "statusZh": "持續噴發",
    "lat": 52.076,
    "lon": -176.13,
-   "text": "The Alaska Volcano Observatory (AVO) reported that slow lava effusion continued to feed a thick flow in Great Sitkin?s summit crater that advanced SE during 7-14 October based on webcam and satellite images. Minor earthquakes consistent with the growth of the lava dome and occasional rockfalls were detected by the seismic network. Weather clouds obscured webcam and satellite views during most of the week, though elev…"
+   "text": "The Alaska Volcano Observatory (AVO) reported that slow lava effusion continued to feed a thick flow in Great Sitkin?s summit crater during 9-13 November based on webcam and satellite images. The S flank of the active lava dome continued to advance very slowly southward. Although conditions were mostly cloudy, a few clear views of the volcano during the week showed a typical steam plume rising from the dome and sligh…"
   },
   {
    "name": "Ibu",
@@ -122,7 +111,7 @@
    "statusZh": "持續噴發",
    "lat": 1.494,
    "lon": 127.632,
-   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that activity at Ibu continued during 1-7 October, with daily eruptive events recorded by the seismic network. Daily gray or white-to-gray ash plumes rose 200-800 m above the summit and drifted in multiple directions. The Alert Level remained at 2 (the second lowest level on a four-level scale) and the public was advised to stay 2 km away from the ac…"
+   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that activity at Ibu continued during 12-18 November, with daily eruptive events recorded by the seismic network. Daily gray ash plumes rose 300-600 m above the summit and drifted in multiple directions. Incandescence at the summit and on the upper flanks was occasionally visible in webcam images. The Alert Level remained at 2 (the second lowest leve…"
   },
   {
    "name": "Kanlaon",
@@ -133,7 +122,7 @@
    "statusZh": "持續噴發",
    "lat": 10.41,
    "lon": 123.13,
-   "text": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported continuing eruptive activity at Kanlaon during 7-14 October. The seismic network recorded 0-19 daily volcanic earthquakes and during 11-13 October 5-6 daily periods of volcanic tremor lasting 2-64 minutes. In general, sulfur dioxide emissions ranged from 932 to 3,219 tonnes per day (t/d), though a peak of 4,656 t/d was recorded on 10 October, …"
+   "text": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported continuing eruptive activity at Kanlaon during 11-18 November. The seismic network generally recorded 1-8 daily volcanic earthquakes, though on 14 November there were 18 volcanic earthquakes including a period of volcanic tremor lasting two minutes. Sulfur dioxide emissions ranged from 1,848 to 3,540 tonnes per day. Volcanic emissions of varia…"
   },
   {
    "name": "Karangetang",
@@ -144,7 +133,7 @@
    "statusZh": "持續噴發",
    "lat": 2.781,
    "lon": 125.407,
-   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that the eruption at Karangetang?s North Crater (Kawah Dua) continued during 8-14 October. White plumes rose as high as 20 m above the summit and drifted in various directions on most days. At 1402 on 11 October a white-and-gray ash plume rose 700 m above the summit and drifted W and NW. Nearly an hour later, at 1459, a white, gray, and brown ash plu…"
+   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that the eruption at Karangetang?s North Crater (Kawah Dua), characterized by the effusion of incandescent material, occasional small explosions, and periodic ash plumes, continued during 12-18 November. Incandescent material at the summit and on the flanks was visible in webcam images on most days. Rumbling sounds and occasional booms were reported.…"
   },
   {
    "name": "Kilauea",
@@ -155,7 +144,18 @@
    "statusZh": "持續噴發",
    "lat": 19.421,
    "lon": -155.287,
-   "text": "The Hawaiian Volcano Observatory (HVO) reported that the eruption within Kilauea?s Kaluapele summit caldera, characterized by incandescence, intermittent spatter, and lava flows from vents along the SW and W margins of Halema`um`u Crater, continued at variable levels during 7-14 October. Incandescence and flaming continued to be visible at the N and S vents during 6-11 October, with periodic spattering at the N vent.…"
+   "text": "The Hawaiian Volcano Observatory (HVO) reported that the eruption within Kilauea?s Kaluapele summit caldera, characterized by incandescence, intermittent spatter, lava fountaining, and lava flows from vents along the SW and W margins of Halema`um`u Crater, continued at variable levels during 11-18 November. Incandescence persisted at both the N and SW vents at variable levels during the week. Flames and spatter burst…"
+  },
+  {
+   "name": "Klyuchevskoy",
+   "zh": "克留赤夫火山",
+   "country": "Russia",
+   "countryZh": "俄羅斯",
+   "status": "cont",
+   "statusZh": "持續噴發",
+   "lat": 56.056,
+   "lon": 160.642,
+   "text": "The Kamchatkan Volcanic Eruption Response Team (KVERT) reported that no additional explosions at Klyuchevskoy had been detected since a period of explosive activity during 15-30 August. A weak thermal anomaly continued to be identified in satellite images and moderate levels of steam-and-gas emissions persisted. The Aviation Color Code was lowered to Green (the lowest level on a four-color scale) at 0325 on 13 Novemb…"
   },
   {
    "name": "Lewotolok",
@@ -166,29 +166,7 @@
    "statusZh": "持續噴發",
    "lat": -8.274,
    "lon": 123.508,
-   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported continuing eruptive activity at Lewotolok during 8-14 October. On 8 and 11 October dense gray ash plumes rose around 500 m above the summit and drifted W and NW, and white steam-and-gas plumes rose 100 m above the summit and also drifted W and NW on 9, 12, and 14 October; no emissions were recorded on 10 and 13 October. Active lava flows on the S and…"
-  },
-  {
-   "name": "Masaya",
-   "zh": "馬薩亞火山",
-   "country": "Nicaragua",
-   "countryZh": "尼加拉瓜",
-   "status": "cont",
-   "statusZh": "持續噴發",
-   "lat": 11.984,
-   "lon": -86.169,
-   "text": "The Washington Volcanic Ash Advisory Center (VAAC) reported that on 9 October ash plumes from Masaya were visible in webcam images rising to 1.2-1.5 km (4,000-5,000 ft) a.s.l. and drifting SW and W. Weather clouds blocked satellite views. Source: Washington Volcanic Ash Advisory Center (VAAC)"
-  },
-  {
-   "name": "Mayon",
-   "zh": "馬榮火山",
-   "country": "Philippines",
-   "countryZh": "菲律賓",
-   "status": "cont",
-   "statusZh": "持續噴發",
-   "lat": 13.257,
-   "lon": 123.685,
-   "text": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported ongoing eruptive activity at Mayon during 7-14 October. The seismic network recorded 6-14 daily volcanic earthquakes. Sulfur dioxide emissions generally averaged 905-1,474 tonnes per day. Daily emissions rose 100-900 m above the crater and drifted WNW, WSW, and SW. Minor Strombolian activity at 0318 on 11 October generated an ash plume that ro…"
+   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported continuing eruptive activity at Lewotolok during 12-18 November. White-and-gray ash plumes rose as high as 300 m above the summit and drifted N, NW, and W on both 14 and 17 November. White plumes rose around 100 m above the summit on most other days. Webcam images showed incandescent material being ejected above the summit and descending the flanks o…"
   },
   {
    "name": "Merapi",
@@ -199,18 +177,7 @@
    "statusZh": "持續噴發",
    "lat": -7.54,
    "lon": 110.446,
-   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that the eruption at Merapi (on Java) continued during 8-14 October with avalanches produced by the active lava dome on the upper SW flank. The seismic network recorded multiple lava avalanches per day on most days that traveled as far as 2 km down the Sat/Putih, Bebeng, and Krasak drainages on the SW flank and the Boyong drainage on the S flank. The…"
-  },
-  {
-   "name": "Popocatepetl",
-   "zh": "波波卡特佩特火山",
-   "country": "Mexico",
-   "countryZh": "墨西哥",
-   "status": "cont",
-   "statusZh": "持續噴發",
-   "lat": 19.023,
-   "lon": -98.622,
-   "text": "The Centro Nacional de Prevención de Desastres (CENAPRED) reported that eruptive activity was low at Popocatépetl during 7-14 October. The seismic network recorded 19-42 long-period events per day, accompanied by steam-and-gas emissions that drifted in multiple directions; the emissions contained small amounts of ash on a few of the days. The seismic network also detected one volcano-tectonic earthquake per day on 9,…"
+   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that the eruption at Merapi (on Java) continued during 12-18 November, with avalanches produced by the active lava dome on the upper SW flank. As many as six daily lava avalanches traveled as far as 2.5 km down Krasak and Sat/Putih drainages on the SW flank and the Boyong drainage on the S flank; weather conditions sometimes obscured views. The Alert…"
   },
   {
    "name": "Purace",
@@ -221,7 +188,7 @@
    "statusZh": "持續噴發",
    "lat": 2.309,
    "lon": -76.395,
-   "text": "The Washington Volcanic Ash Advisory Center (VAAC) reported that during 8-14 October daily ash plumes from Puracé rose to 5.1-6.1 km (17,000-20,000 ft) a.s.l., or as high as 1.4 km above the summit, and drifted NW, WNW, and SW based on webcam images, satellite images, weather models, and Volcano Observatory Notices to Aviation issued by the Servicio Geológico Colombiano (SGC). Emissions on 13 October were considered …"
+   "text": "The Servicio Geológico Colombiano (SGC) reported that eruptive activity at Puracé continued during 10-16 November. Seismicity indicating fluid movement beneath Puracé and Piocollo volcanoes at depths less than 3 km was at similar levels to the previous week. Seismic signals related to rock-fracturing (volcano-tectonic events) were located around 13 km NE at depths of 7-10 km and beneath the Puracé and Piocollo volcan…"
   },
   {
    "name": "Sabancaya",
@@ -232,7 +199,7 @@
    "statusZh": "持續噴發",
    "lat": -15.787,
    "lon": -71.857,
-   "text": "The Instituto Geofísico del Perú?s (IGP) Centro Vulcanológico Nacional (CENVUL) reported continuing eruptive activity at Sabancaya during 5-11 October. The seismic network detected 18 seismic events associated with the movement of magmatic fluids, along with earthquakes indicating internal rock fracturing; no volcanic explosions occurred during the period. Gas, steam, and ash emissions periodically rose as high as 80…"
+   "text": "The Instituto Geofísico del Perú?s (IGP) Centro Vulcanológico Nacional (CENVUL) reported continuing eruptive activity at Sabancaya during 9-15 November. The seismic network detected 18 seismic events associated with the movement of magmatic fluids, along with earthquakes indicating internal rock fracturing; no volcanic explosions occurred during the week. Gas-and-steam emissions periodically rose as high as 600 m abo…"
   },
   {
    "name": "Santa Maria",
@@ -243,7 +210,7 @@
    "statusZh": "持續噴發",
    "lat": 14.757,
    "lon": -91.552,
-   "text": "The Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología (INSIVUMEH) reported ongoing eruptive activity at Santa Maria?s Santiaguito dome complex during 7-14 October, with continuing lava extrusion at Caliente dome. Incandescence at the summit was observed during dark hours. Effusion of blocky lava and collapses of material produced daily incandescent block avalanches that descended the flanks, p…"
+   "text": "The Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología (INSIVUMEH) reported ongoing eruptive activity at Santa Maria?s Santiaguito dome complex during 11-18 November, with continuing lava extrusion at Caliente dome. Incandescence at the summit was observed during dark hours. Effusion of blocky lava and collapses of material produced daily incandescent block avalanches that descended multiple fl…"
   },
   {
    "name": "Semeru",
@@ -254,7 +221,7 @@
    "statusZh": "持續噴發",
    "lat": -8.108,
    "lon": 112.922,
-   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that activity continued at Semeru during 8-14 October, with daily eruptive events recorded by the seismic network. White-to-gray or gray ash plumes rose 300-1,000 m above the summit and drifted in multiple directions on most days; emissions were not visible due to weather conditions on 8 and 10 October. The Alert Level remained at 3 (the second highe…"
+   "text": "The Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) reported that activity continued at Semeru during 5-11 November, with daily eruptive events recorded by the seismic network. Gray or gray-and-white ash plumes rose 200-1,000 m above the summit and drifted S, SW, and W. The Alert Level remained at 3 (the second highest level on a scale of 1-4) and the public was warned to stay at least 5 km away from the Jongg…"
   },
   {
    "name": "Sheveluch",
@@ -265,7 +232,7 @@
    "statusZh": "持續噴發",
    "lat": 56.653,
    "lon": 161.36,
-   "text": "The Kamchatkan Volcanic Eruption Response Team (KVERT) reported continuing lava effusion and explosive activity at the lava domes along the N crater floor of Young Sheveluch (on the SW flank of Old Sheveluch) during 7-14 October. A thermal anomaly was identified in satellite images on a few of the days; weather clouds occasionally obscured views. The Aviation Color Code remained at Orange (the second highest level on…"
+   "text": "The Kamchatkan Volcanic Eruption Response Team (KVERT) reported continuing lava effusion and explosive activity at the lava domes along the N crater floor of Young Sheveluch (on the SW flank of Old Sheveluch) during 11-18 November. A daily thermal anomaly was identified in satellite images. Explosions on 16 November produced ash plumes that rose up to 7 km (23,000 ft) a.s.l. and drifted 230 km ENE. The Aviation Color…"
   },
   {
    "name": "Stromboli",
@@ -276,7 +243,7 @@
    "statusZh": "持續噴發",
    "lat": 38.789,
    "lon": 15.213,
-   "text": "The Sezione di Catania - Osservatorio Etneo (INGV) reported that eruptive activity continued at Stromboli during 5-11 October. Webcam images showed Strombolian activity from vents in Area N within the upper part of the Sciara del Fuoco, and vents in Area C-S (South-Central Crater) on the crater terrace. Explosions at Area N ejected lapilli and bombs above the vents and explosions at Area C-S ejected both fine and coa…"
+   "text": "The Sezione di Catania - Osservatorio Etneo (INGV) reported that eruptive activity continued at Stromboli during 9-15 November. Webcam images showed Strombolian activity from vents in Area N within the upper part of the Sciara del Fuoco, and vents in Area C-S (South-Central Crater) on the crater terrace. Explosions at Area N ejected lapilli and bombs above the vents and explosions at Area C-S ejected both fine and co…"
   },
   {
    "name": "Suwanosejima",
@@ -287,18 +254,18 @@
    "statusZh": "持續噴發",
    "lat": 29.638,
    "lon": 129.714,
-   "text": "The Japan Meteorological Agency (JMA) reported that eruptive activity at Suwanosejima's Ontake Crater during 7-8 October produced ash plumes that rose as high as 400 m above the crater rim. The activity was the first recorded since 25 July. The Alert Level remained at 2 (the second level on a five-level scale) and the public was warned to be cautious within 1.5 km of the crater. Source: Japan Meteorological Agency (J…"
+   "text": "The Japan Meteorological Agency (JMA) reported that eruptive activity at Suwanosejima?s Otake Crater continued during 6-13 November. Crater incandescence was observed at night with a high-sensitivity camera. An eruptive event on 11 November produced an ash plume that rose as high as 400 m above the crater rim. The Alert Level remained at 2 (the second level on a five-level scale) and the public was warned to be cauti…"
   },
   {
-   "name": "Taal",
-   "zh": "塔阿爾火山",
-   "country": "Philippines",
-   "countryZh": "菲律賓",
-   "status": "cont",
-   "statusZh": "持續噴發",
-   "lat": 14.011,
-   "lon": 120.998,
-   "text": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported eruptive activity at Taal during 6-12 October. The seismic network recorded 0-34 daily volcanic earthquakes, including 1-9 periods of volcanic tremor each day during 7-10 October, with periods lasting between 2 and 82 minutes. Daily gas-and-steam emissions generally rose 600-1,500 m above the crater rim and drifted W, SW, and SE. Sulfur dioxid…"
+   "name": "Katmai",
+   "zh": "",
+   "country": "United States",
+   "countryZh": "美國",
+   "status": "unrest",
+   "statusZh": "其他觀測",
+   "lat": 58.279,
+   "lon": -154.953,
+   "text": "The Alaska Volcano Observatory (AVO) reported that on 14 and 16 November strong winds in the vicinity of Katmai and the Valley of Ten Thousand Smokes dispersed unconsolidated ash up to 1.8 km (6,000 ft) a.s.l. to the SE. The ash was originally deposited during the Novarupta-Katmai eruption in 1912. The Volcano Alert Level remained at Normal (the lowest level on a four-level scale) and the Aviation Color Code remained…"
   }
  ]
 }
