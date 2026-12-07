@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30",
+ "built": "2026-12-07",
  "source": "YouTube 公開直播(各頻道)",
  "cams": [
   {
@@ -15,6 +15,18 @@
    "ch": "Taipei Travel Live Cam  台北觀光即時影像 "
   },
   {
+   "id": "sunmoonlake",
+   "zh": "日月潭",
+   "ico": "🏞️",
+   "lat": 23.857,
+   "lon": 120.915,
+   "cc": "TW",
+   "tz": "Asia/Taipei",
+   "v": "W8y4AjMNbf8",
+   "t": "Ⓒ-01-🔴日月潭 以及 南投縣 重要路口即時影像輪播24H》 24/7, 365 天氣、地震、車流人流狀況 爵士音樂中文 Jazz-🅣Ⓣ44",
+   "ch": "禿鷹 x TUI Hz"
+  },
+  {
    "id": "kenting",
    "zh": "墾丁海灘",
    "ico": "🏖️",
@@ -22,9 +34,9 @@
    "lon": 120.7797,
    "cc": "TW",
    "tz": "Asia/Taipei",
-   "v": "hrpwltQqtq0",
-   "t": "墾丁大街即時影像2(南下)4K",
-   "ch": "墾丁國家公園"
+   "v": "6RtD55kIdj4",
+   "t": "【墾丁LIVE】恆春關山「海景、夕陽、星空、閃電、月光海」24小時不間斷即時影像 / 半島秘境達人工作坊提供/ Hengchun Guanshan Live Camera Taiw",
+   "ch": "半島秘境達人工作坊"
   },
   {
    "id": "shibuya",
@@ -58,9 +70,9 @@
    "lon": 135.5013,
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "v": "7ls-RzfPWKU",
-   "t": "【LIVE】大阪 道頓堀 ライブカメラ　osaka Dotonbori LiveCamera",
-   "ch": "ラジカルビデオジョッキー RVJJP"
+   "v": "6OgYfTMOmhY",
+   "t": "【LIVE】6代目『グリコ看板』リニューアル工事始まる　大阪・道頓堀ライブカメラ　Osaka Dotonbori #道頓堀 #ライブカメラ",
+   "ch": "MBS NEWS"
   },
   {
    "id": "sapporo",
@@ -70,9 +82,9 @@
    "lon": 141.3545,
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "v": "wRYonRnKsKw",
-   "t": "【LIVE】いまの札幌・すすきの交差点　| 24時間ライブカメラ",
-   "ch": "SODANEチャンネル"
+   "v": "zkCn9su9Wio",
+   "t": "ライブカメラ  岩見沢(STV札幌テレビ放送)北海道岩見沢市 /Live Camera Iwamizawa , Hokkaido",
+   "ch": "STV札幌テレビ放送 公式"
   },
   {
    "id": "seoul",
@@ -106,9 +118,9 @@
    "lon": 103.852,
    "cc": "SG",
    "tz": "Asia/Singapore",
-   "v": "rQ3VvxadJeo",
-   "t": "【LIVE CAMERA】Downtown Singapore　シンガポール　ライブカメラ",
-   "ch": "SingReef"
+   "v": "V12sYjlxiqg",
+   "t": "🔴 Singapore City Live Camera | 4K UHD",
+   "ch": "DIKIPIDIA"
   },
   {
    "id": "bangkok",
@@ -147,18 +159,6 @@
    "ch": "afarTV"
   },
   {
-   "id": "dubai",
-   "zh": "杜拜 哈里發塔",
-   "ico": "🏜️",
-   "lat": 25.1972,
-   "lon": 55.2744,
-   "cc": "AE",
-   "tz": "Asia/Dubai",
-   "v": "UiTUwnYLqi0",
-   "t": "Live from Villa del GAVI | Construction Progress on Dubai Islands",
-   "ch": "Mr. Eight | Branded Residences"
-  },
-  {
    "id": "makkah",
    "zh": "麥加 禁寺",
    "ico": "🕋",
@@ -171,18 +171,6 @@
    "ch": "قناة القران الكريم"
   },
   {
-   "id": "jerusalem",
-   "zh": "耶路撒冷 西牆",
-   "ico": "🕍",
-   "lat": 31.7767,
-   "lon": 35.2345,
-   "cc": "IL",
-   "tz": "Asia/Jerusalem",
-   "v": "77akujLn4k8",
-   "t": "EarthCam Live: Western Wall  (Jerusalem, Israel)",
-   "ch": "EarthCam"
-  },
-  {
    "id": "istanbul",
    "zh": "伊斯坦堡",
    "ico": "🕌",
@@ -190,9 +178,9 @@
    "lon": 28.9784,
    "cc": "TR",
    "tz": "Europe/Istanbul",
-   "v": "v4wU629WmXk",
-   "t": "🔴 Istanbul Airport LIVE · IST Departures & Arrivals Board + Runway Radar 24/7 ✈️",
-   "ch": "SkyRadar 24"
+   "v": "A-tp6nYVWOA",
+   "t": "Istanbul:Galata & Kız Kulesi Live Stream Istanbul #Bosphorus #Istanbul #boğaz #live #kizku",
+   "ch": "Istanbul: Golden Horn Live: Galata & Kız"
   },
   {
    "id": "abbeyroad",
@@ -205,18 +193,6 @@
    "v": "zMCea32gpmg",
    "t": "EarthCam Live:  Abbey Road Crossing (London, England)",
    "ch": "EarthCam"
-  },
-  {
-   "id": "london",
-   "zh": "倫敦",
-   "ico": "💂",
-   "lat": 51.5007,
-   "lon": -0.1246,
-   "cc": "GB",
-   "tz": "Europe/London",
-   "v": "FTLvEc6LL7Y",
-   "t": "🔴LIVE Notting Hill Gate Station - London 4K Webcam",
-   "ch": "Notting Hill Gate Cam"
   },
   {
    "id": "paris",
@@ -262,9 +238,9 @@
    "lon": 4.8926,
    "cc": "NL",
    "tz": "Europe/Amsterdam",
-   "v": "1phWWCgzXgM",
-   "t": "Amsterdam - Stationseiland - Centraal station (4G mobile connection)",
-   "ch": "Bouwwebcam - live stream & timelapse vid"
+   "v": "Gd9d4q6WvUY",
+   "t": "Now4Rent.NL | Amsterdam De Dam | Pan Tilt Zoom Camera | Ultra HD (4K)",
+   "ch": "Now4Rent"
   },
   {
    "id": "prague",
@@ -279,18 +255,6 @@
    "ch": "CamStreamer"
   },
   {
-   "id": "zermatt",
-   "zh": "瑞士 馬特洪峰",
-   "ico": "⛰️",
-   "lat": 45.9763,
-   "lon": 7.6586,
-   "cc": "CH",
-   "tz": "Europe/Zurich",
-   "v": "3GaeU2piVXE",
-   "t": "SWITZERLAND 8K UHD | Europe’s Alpine Wonder – Matterhorn, Crystal Lakes & Mountain Village",
-   "ch": "Serene Dreamlands 8K"
-  },
-  {
    "id": "barcelona",
    "zh": "巴塞隆納",
    "ico": "⚽",
@@ -298,7 +262,7 @@
    "lon": 2.1734,
    "cc": "ES",
    "tz": "Europe/Madrid",
-   "v": "YDCeNHGaids",
+   "v": "S_1G1i3kzNU",
    "t": "​Barcelona Directo 24/7 Live Cam  🔴 Webcam Baix Guinardó Skyline ( España Spain) Vistas ​ ",
    "ch": "NicusNicusNicus(mil_house23)"
   },
@@ -346,9 +310,9 @@
    "lon": -115.5708,
    "cc": "CA",
    "tz": "America/Edmonton",
-   "v": "HghxOQ12dy4",
-   "t": "Banff Centre Spray Valley",
-   "ch": "Banff Centre for Arts and Creativity"
+   "v": "XWycI9JgAwU",
+   "t": "Standish and Strawberry",
+   "ch": "Banff Sunshine Village"
   },
   {
    "id": "niagara",
@@ -370,9 +334,21 @@
    "lon": -122.4177,
    "cc": "US",
    "tz": "America/Los_Angeles",
-   "v": "BSWhGNXxT9A",
-   "t": "🔴 Mersea Restaurant LIVE Bay View · San Francisco Skyline, Golden Gate & Luxury Waterfront",
-   "ch": "Teleport.camera"
+   "v": "46UxBBAzSaY",
+   "t": "🔴 Golden Gate Bridge Live Cam 4K 🌉 San Francisco Sunset & Palace of Fine Arts + 528 Hz Pia",
+   "ch": "Golden Gate Bridge Livestream"
+  },
+  {
+   "id": "yellowstone",
+   "zh": "黃石公園 老忠實泉",
+   "ico": "♨️",
+   "lat": 44.4605,
+   "lon": -110.8281,
+   "cc": "US",
+   "tz": "America/Denver",
+   "v": "MOJHg6uvGwE",
+   "t": "🔴 Yellowstone National Park LIVE 24/7 | Old Faithful Geyser Winter Cam & Relaxing Nature",
+   "ch": "Story For You"
   },
   {
    "id": "kilauea",
@@ -406,9 +382,9 @@
    "lon": -155.778,
    "cc": "US",
    "tz": "America/Anchorage",
-   "v": "J7ZrIDvqlic",
-   "t": "LIVE Brooks Falls - Katmai National Park, Alaska 2026 | explore.org",
-   "ch": "Explore Live Nature Cams"
+   "v": "uLgdUiT9WZQ",
+   "t": "LIVE Dumpling Mountain - Katmai National Park, Alaska Camera | explore.org",
+   "ch": "Explore Northern Lights & Nature Meditat"
   },
   {
    "id": "rio",
@@ -418,8 +394,8 @@
    "lon": -43.2105,
    "cc": "BR",
    "tz": "America/Sao_Paulo",
-   "v": "mWJXvFSirAc",
-   "t": "Rio de Janeiro Cam - Copacabana Posto 3",
+   "v": "A9Ztonz1Lgs",
+   "t": "Webcam Rio de Janeiro Copacabana Posto 6",
    "ch": "Homes in Rio"
   },
   {
@@ -442,8 +418,8 @@
    "lon": 31.5,
    "cc": "ZA",
    "tz": "Africa/Johannesburg",
-   "v": "qpukdDslCjk",
-   "t": "Wild Africa Live!  24/7 Safari Cam | Watch Lions, Elephants & More",
+   "v": "XsOU8JnEpNM",
+   "t": "ol Donyo Lodge | Wildlife Live Stream – Kenya",
    "ch": "Africam"
   },
   {
@@ -454,21 +430,9 @@
    "lon": 36.899,
    "cc": "KE",
    "tz": "Africa/Nairobi",
-   "v": "XsOU8JnEpNM",
-   "t": "ol Donyo Lodge | Wildlife Live Stream – Kenya",
-   "ch": "Africam"
-  },
-  {
-   "id": "giza",
-   "zh": "埃及 吉薩金字塔",
-   "ico": "🐫",
-   "lat": 29.9792,
-   "lon": 31.1342,
-   "cc": "EG",
-   "tz": "Africa/Cairo",
-   "v": "jP_sRaEUNgU",
-   "t": "🔴 WATCH NOW: Mysteries of the World's Pyramids | Expedition Unknown | Discovery",
-   "ch": "Discovery"
+   "v": "7x5kRo1B84Y",
+   "t": "LIVE African River Wildlife - Kenya Hippo & Crocodile Cam - MPALA | explore.org",
+   "ch": "Explore African Wildlife"
   },
   {
    "id": "sydney",
