@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07",
+ "built": "2026-12-14",
  "source": "YouTube 公開直播(各頻道)",
  "cams": [
   {
@@ -34,9 +34,9 @@
    "lon": 120.7797,
    "cc": "TW",
    "tz": "Asia/Taipei",
-   "v": "6RtD55kIdj4",
-   "t": "【墾丁LIVE】恆春關山「海景、夕陽、星空、閃電、月光海」24小時不間斷即時影像 / 半島秘境達人工作坊提供/ Hengchun Guanshan Live Camera Taiw",
-   "ch": "半島秘境達人工作坊"
+   "v": "hrpwltQqtq0",
+   "t": "墾丁大街即時影像2(南下)4K",
+   "ch": "墾丁國家公園"
   },
   {
    "id": "shibuya",
@@ -71,7 +71,7 @@
    "cc": "JP",
    "tz": "Asia/Tokyo",
    "v": "6OgYfTMOmhY",
-   "t": "【LIVE】6代目『グリコ看板』リニューアル工事始まる　大阪・道頓堀ライブカメラ　Osaka Dotonbori #道頓堀 #ライブカメラ",
+   "t": "【LIVE】グリコ看板の「ランナーはどこへ？」　大阪・道頓堀ライブカメラ　Osaka Dotonbori #道頓堀 #ライブカメラ",
    "ch": "MBS NEWS"
   },
   {
@@ -82,9 +82,9 @@
    "lon": 141.3545,
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "v": "zkCn9su9Wio",
-   "t": "ライブカメラ  岩見沢(STV札幌テレビ放送)北海道岩見沢市 /Live Camera Iwamizawa , Hokkaido",
-   "ch": "STV札幌テレビ放送 公式"
+   "v": "wRYonRnKsKw",
+   "t": "【LIVE】いまの札幌・すすきの交差点　| 24時間ライブカメラ",
+   "ch": "SODANEチャンネル"
   },
   {
    "id": "seoul",
@@ -106,7 +106,7 @@
    "lon": 114.1694,
    "cc": "HK",
    "tz": "Asia/Hong_Kong",
-   "v": "XN-ArdUrqtc",
+   "v": "GOnFwdeNxGI",
    "t": "【香港直播】實時東九龍維港 hk live camera , hong kong live stream, Country & Folk bgm, 輕鬆音樂",
    "ch": "Marcus Wong"
   },
@@ -118,9 +118,9 @@
    "lon": 103.852,
    "cc": "SG",
    "tz": "Asia/Singapore",
-   "v": "V12sYjlxiqg",
-   "t": "🔴 Singapore City Live Camera | 4K UHD",
-   "ch": "DIKIPIDIA"
+   "v": "rQ3VvxadJeo",
+   "t": "【LIVE CAMERA】Downtown Singapore　シンガポール　ライブカメラ",
+   "ch": "SingReef"
   },
   {
    "id": "bangkok",
@@ -154,21 +154,21 @@
    "lon": 86.925,
    "cc": "NP",
    "tz": "Asia/Kathmandu",
-   "v": "AndDG9BO6wo",
+   "v": "qpI4A3nlfhQ",
    "t": "🔴 LIVE 4K: Mount Everest, Lhotse & Ama Dablam — 24/7 Himalayas, Nepal",
    "ch": "afarTV"
   },
   {
-   "id": "makkah",
-   "zh": "麥加 禁寺",
-   "ico": "🕋",
-   "lat": 21.4225,
-   "lon": 39.8262,
-   "cc": "SA",
-   "tz": "Asia/Riyadh",
-   "v": "IsJTAdC3-Jw",
-   "t": "بث مباشر || قناة القرآن الكريم Makkah Live",
-   "ch": "قناة القران الكريم"
+   "id": "jerusalem",
+   "zh": "耶路撒冷 西牆",
+   "ico": "🕍",
+   "lat": 31.7767,
+   "lon": 35.2345,
+   "cc": "IL",
+   "tz": "Asia/Jerusalem",
+   "v": "LAo1ww3zkkQ",
+   "t": "EarthCam Live: Western Wall  (Jerusalem, Israel)",
+   "ch": "EarthCam"
   },
   {
    "id": "istanbul",
@@ -178,9 +178,9 @@
    "lon": 28.9784,
    "cc": "TR",
    "tz": "Europe/Istanbul",
-   "v": "A-tp6nYVWOA",
-   "t": "Istanbul:Galata & Kız Kulesi Live Stream Istanbul #Bosphorus #Istanbul #boğaz #live #kizku",
-   "ch": "Istanbul: Golden Horn Live: Galata & Kız"
+   "v": "v4wU629WmXk",
+   "t": "🔴 Istanbul Airport LIVE · IST Departures & Arrivals Board + Runway Radar 24/7 ✈️",
+   "ch": "SkyRadar 24"
   },
   {
    "id": "abbeyroad",
@@ -193,6 +193,18 @@
    "v": "zMCea32gpmg",
    "t": "EarthCam Live:  Abbey Road Crossing (London, England)",
    "ch": "EarthCam"
+  },
+  {
+   "id": "london",
+   "zh": "倫敦",
+   "ico": "💂",
+   "lat": 51.5007,
+   "lon": -0.1246,
+   "cc": "GB",
+   "tz": "Europe/London",
+   "v": "PG_o_ENLQVQ",
+   "t": "🔴LIVE Notting Hill Gate Station - London 4K Webcam",
+   "ch": "Notting Hill Gate Cam"
   },
   {
    "id": "paris",
@@ -214,8 +226,8 @@
    "lon": 12.3358,
    "cc": "IT",
    "tz": "Europe/Rome",
-   "v": "a1mcaV3Sf9U",
-   "t": "🔴 LIVE 24/7  Rolling Cam Venice - Live Cam in Venice Italy - Livecam en direct #venice",
+   "v": "r8N6IsoIkTk",
+   "t": "🔴 4K Live Webcam on Grand Canal, Venice - Live Stream from Ristorante Trattoria Povoledo",
    "ch": "I Love You Venice"
   },
   {
@@ -226,9 +238,9 @@
    "lon": 12.4964,
    "cc": "IT",
    "tz": "Europe/Rome",
-   "v": "wwkVJ-jL3CI",
-   "t": "Roma Five Suites - Piazza Venezia - Live Webcam from Rome",
-   "ch": "Roma Five Suites"
+   "v": "gXm3PGF4z0s",
+   "t": "Rome Live Cam - St. Peter's Dome, Prati district",
+   "ch": "Webcam Italia"
   },
   {
    "id": "amsterdam",
@@ -255,6 +267,18 @@
    "ch": "CamStreamer"
   },
   {
+   "id": "jungfrau",
+   "zh": "瑞士 少女峰",
+   "ico": "🏔️",
+   "lat": 46.5475,
+   "lon": 7.9853,
+   "cc": "CH",
+   "tz": "Europe/Zurich",
+   "v": "_r1bRmNstdw",
+   "t": "Berner Oberland Live: Eiger, Mönch, Jungfrau & Thunersee – Webcam Chalet Hinkelstein Beate",
+   "ch": "Tour-Tips"
+  },
+  {
    "id": "barcelona",
    "zh": "巴塞隆納",
    "ico": "⚽",
@@ -262,9 +286,9 @@
    "lon": 2.1734,
    "cc": "ES",
    "tz": "Europe/Madrid",
-   "v": "S_1G1i3kzNU",
-   "t": "​Barcelona Directo 24/7 Live Cam  🔴 Webcam Baix Guinardó Skyline ( España Spain) Vistas ​ ",
-   "ch": "NicusNicusNicus(mil_house23)"
+   "v": "Nt_zvEvPJYk",
+   "t": "Barcelona Live Camera with ambient sound in 4K UHD",
+   "ch": "Barcelona_Views"
   },
   {
    "id": "iceland",
@@ -310,9 +334,9 @@
    "lon": -115.5708,
    "cc": "CA",
    "tz": "America/Edmonton",
-   "v": "XWycI9JgAwU",
-   "t": "Standish and Strawberry",
-   "ch": "Banff Sunshine Village"
+   "v": "zuA_ELazb5Q",
+   "t": "Live Streaming - Rimrock Banff, EMBLEMS Collection",
+   "ch": "Rimrock Banff"
   },
   {
    "id": "niagara",
@@ -334,21 +358,9 @@
    "lon": -122.4177,
    "cc": "US",
    "tz": "America/Los_Angeles",
-   "v": "46UxBBAzSaY",
-   "t": "🔴 Golden Gate Bridge Live Cam 4K 🌉 San Francisco Sunset & Palace of Fine Arts + 528 Hz Pia",
-   "ch": "Golden Gate Bridge Livestream"
-  },
-  {
-   "id": "yellowstone",
-   "zh": "黃石公園 老忠實泉",
-   "ico": "♨️",
-   "lat": 44.4605,
-   "lon": -110.8281,
-   "cc": "US",
-   "tz": "America/Denver",
-   "v": "MOJHg6uvGwE",
-   "t": "🔴 Yellowstone National Park LIVE 24/7 | Old Faithful Geyser Winter Cam & Relaxing Nature",
-   "ch": "Story For You"
+   "v": "BSWhGNXxT9A",
+   "t": "🔴 Mersea Restaurant LIVE Bay View · San Francisco Skyline, Golden Gate & Luxury Waterfront",
+   "ch": "Teleport.camera"
   },
   {
    "id": "kilauea",
