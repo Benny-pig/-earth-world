@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14",
+ "built": "2026-12-21",
  "source": "YouTube 公開直播(各頻道)",
  "cams": [
   {
@@ -13,18 +13,6 @@
    "v": "z_fY1pj1VBw",
    "t": "【Taipei 4k Live Cam】Overlooking Taipei at the top of Xiangshan｜Taipei 101 | Taiwan | Taipe",
    "ch": "Taipei Travel Live Cam  台北觀光即時影像 "
-  },
-  {
-   "id": "sunmoonlake",
-   "zh": "日月潭",
-   "ico": "🏞️",
-   "lat": 23.857,
-   "lon": 120.915,
-   "cc": "TW",
-   "tz": "Asia/Taipei",
-   "v": "W8y4AjMNbf8",
-   "t": "Ⓒ-01-🔴日月潭 以及 南投縣 重要路口即時影像輪播24H》 24/7, 365 天氣、地震、車流人流狀況 爵士音樂中文 Jazz-🅣Ⓣ44",
-   "ch": "禿鷹 x TUI Hz"
   },
   {
    "id": "kenting",
@@ -71,7 +59,7 @@
    "cc": "JP",
    "tz": "Asia/Tokyo",
    "v": "6OgYfTMOmhY",
-   "t": "【LIVE】グリコ看板の「ランナーはどこへ？」　大阪・道頓堀ライブカメラ　Osaka Dotonbori #道頓堀 #ライブカメラ",
+   "t": "【LIVE】グリコ看板の「ランナーはどこへ？」　大阪・道頓堀ライブカメラ　Osaka Dotonbori #道頓堀 #ライブカメラ 【生配信】",
    "ch": "MBS NEWS"
   },
   {
@@ -82,9 +70,9 @@
    "lon": 141.3545,
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "v": "wRYonRnKsKw",
-   "t": "【LIVE】いまの札幌・すすきの交差点　| 24時間ライブカメラ",
-   "ch": "SODANEチャンネル"
+   "v": "-OQGljFAumI",
+   "t": "［LIVE CAMERA］札幌 狸小路 ライブカメラ（４丁目） Tanukikoji Shopping Street in Sapporo, Hokkaido, Japan.",
+   "ch": "たぬきやLIVE"
   },
   {
    "id": "seoul",
@@ -135,18 +123,6 @@
    "ch": "The Real Samui Webcam"
   },
   {
-   "id": "bali",
-   "zh": "峇里島",
-   "ico": "🌺",
-   "lat": -8.718,
-   "lon": 115.1686,
-   "cc": "ID",
-   "tz": "Asia/Makassar",
-   "v": "L1duJDAqbJY",
-   "t": "Bali Weather Live Webcam | Wide 4K Panorama from Bukit Jimbaran",
-   "ch": "Bali Weather Live Stream"
-  },
-  {
    "id": "everest",
    "zh": "聖母峰",
    "ico": "🏔️",
@@ -157,6 +133,30 @@
    "v": "qpI4A3nlfhQ",
    "t": "🔴 LIVE 4K: Mount Everest, Lhotse & Ama Dablam — 24/7 Himalayas, Nepal",
    "ch": "afarTV"
+  },
+  {
+   "id": "dubai",
+   "zh": "杜拜 哈里發塔",
+   "ico": "🏜️",
+   "lat": 25.1972,
+   "lon": 55.2744,
+   "cc": "AE",
+   "tz": "Asia/Dubai",
+   "v": "N0FToAjgBn4",
+   "t": "Dubai Live 24/7 🇦🇪 Amazing City Center [ 4K ] Walking Tour",
+   "ch": "UinDubai"
+  },
+  {
+   "id": "makkah",
+   "zh": "麥加 禁寺",
+   "ico": "🕋",
+   "lat": 21.4225,
+   "lon": 39.8262,
+   "cc": "SA",
+   "tz": "Asia/Riyadh",
+   "v": "xc_UFb1rV9I",
+   "t": "🔴 Makkah Live HD | بث مباشر مكة المكرمة | الحرم المكي مباشر | قناة القرآن الكريم السعودية",
+   "ch": "القرآن الکریم"
   },
   {
    "id": "jerusalem",
@@ -178,9 +178,9 @@
    "lon": 28.9784,
    "cc": "TR",
    "tz": "Europe/Istanbul",
-   "v": "v4wU629WmXk",
-   "t": "🔴 Istanbul Airport LIVE · IST Departures & Arrivals Board + Runway Radar 24/7 ✈️",
-   "ch": "SkyRadar 24"
+   "v": "fKgK_p9ruYM",
+   "t": "iGA Istanbul Airport | Camera 1 LIVE",
+   "ch": "Istanbul Airport TV"
   },
   {
    "id": "abbeyroad",
@@ -202,7 +202,7 @@
    "lon": -0.1246,
    "cc": "GB",
    "tz": "Europe/London",
-   "v": "PG_o_ENLQVQ",
+   "v": "mN8kdMVb9sQ",
    "t": "🔴LIVE Notting Hill Gate Station - London 4K Webcam",
    "ch": "Notting Hill Gate Cam"
   },
@@ -214,9 +214,9 @@
    "lon": 2.3522,
    "cc": "FR",
    "tz": "Europe/Paris",
-   "v": "-xzg3wujOVM",
-   "t": "Sacré-Cœur de Montmartre - Live Webcam 24/7 | PARIS TV",
-   "ch": "PARIS TV"
+   "v": "OJubYVOY2sQ",
+   "t": "Christmas in Paris 🎄 LIVE — Festive Streets & Christmas Lights | France",
+   "ch": "SGK Walks"
   },
   {
    "id": "venice",
@@ -286,7 +286,7 @@
    "lon": 2.1734,
    "cc": "ES",
    "tz": "Europe/Madrid",
-   "v": "Nt_zvEvPJYk",
+   "v": "ZGdeN8bJAog",
    "t": "Barcelona Live Camera with ambient sound in 4K UHD",
    "ch": "Barcelona_Views"
   },
@@ -334,9 +334,9 @@
    "lon": -115.5708,
    "cc": "CA",
    "tz": "America/Edmonton",
-   "v": "zuA_ELazb5Q",
-   "t": "Live Streaming - Rimrock Banff, EMBLEMS Collection",
-   "ch": "Rimrock Banff"
+   "v": "JjV6H58JjN0",
+   "t": "Aurora Cam",
+   "ch": "Banff Sunshine Village"
   },
   {
    "id": "niagara",
@@ -361,6 +361,30 @@
    "v": "BSWhGNXxT9A",
    "t": "🔴 Mersea Restaurant LIVE Bay View · San Francisco Skyline, Golden Gate & Luxury Waterfront",
    "ch": "Teleport.camera"
+  },
+  {
+   "id": "lasvegas",
+   "zh": "拉斯維加斯",
+   "ico": "🎰",
+   "lat": 36.1147,
+   "lon": -115.1728,
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "v": "i_zHnBgVPeQ",
+   "t": "LIVE: Las Vegas Strip Stream | Real-Time View",
+   "ch": "LV Strip Cam"
+  },
+  {
+   "id": "yellowstone",
+   "zh": "黃石公園 老忠實泉",
+   "ico": "♨️",
+   "lat": 44.4605,
+   "lon": -110.8281,
+   "cc": "US",
+   "tz": "America/Denver",
+   "v": "_2DJ94GGUcg",
+   "t": "🔴 LIVE: Yellowstone National Park 24/7 Cam | Old Faithful Geyser, Wildlife & Live Winter S",
+   "ch": "America Wild Live\n\n"
   },
   {
    "id": "kilauea",
@@ -430,8 +454,8 @@
    "lon": 31.5,
    "cc": "ZA",
    "tz": "Africa/Johannesburg",
-   "v": "XsOU8JnEpNM",
-   "t": "ol Donyo Lodge | Wildlife Live Stream – Kenya",
+   "v": "qpukdDslCjk",
+   "t": "Wildlife Watch LIVE: 24/7 Africa Safari | Non-Stop Waterhole Action",
    "ch": "Africam"
   },
   {
@@ -442,9 +466,9 @@
    "lon": 36.899,
    "cc": "KE",
    "tz": "Africa/Nairobi",
-   "v": "7x5kRo1B84Y",
-   "t": "LIVE African River Wildlife - Kenya Hippo & Crocodile Cam - MPALA | explore.org",
-   "ch": "Explore African Wildlife"
+   "v": "bEmFpjwMOvs",
+   "t": "Live From Lentorre, Kenya | Live Wildlife Camera",
+   "ch": "Africam"
   },
   {
    "id": "sydney",
@@ -466,9 +490,9 @@
    "lon": 174.7762,
    "cc": "NZ",
    "tz": "Pacific/Auckland",
-   "v": "AajdfhglWd8",
-   "t": "Lyall Bay, Wellington, New Zealand - Live Stream",
-   "ch": "John Young"
+   "v": "wVtzYZkjQS8",
+   "t": "Auckland Live Camera · Viaduct Harbour & Harbour Bridge, New Zealand · 4K 24/7 🔴",
+   "ch": "Auckland Viaduct View"
   }
  ]
 }
